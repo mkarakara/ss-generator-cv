@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --brand-navy-dark: #061430;
+  --brand-navy: #0a2a66;
+  --brand-navy-soft: #163d87;
+  --brand-orange: #f47b20;
+  --brand-orange-hover: #dc6814;
+  --brand-orange-soft: #fff3e8;
+  --brand-surface: #f4f7fc;
+}
+
+body {
+  background-color: var(--brand-surface);
+  color: #0f172a;
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* A4 Print / PDF export */
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: 210mm;
+    height: 297mm;
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .cv-print-wrapper {
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    width: 210mm !important;
+    min-height: 297mm !important;
+  }
+
+  .cv-page-break-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
